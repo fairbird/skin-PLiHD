@@ -385,6 +385,10 @@
 			<convert type="ServiceInfo">Is4K</convert>
 			<convert type="ConditionalShowHide"/>
 		</widget>
+		<widget source="session.CurrentService" render="Pixmap" pixmap="infobar/ico_softcsa.png" position="1641,901" size="60,32" zPosition="4" alphaTest="on">
+			<convert type="ServiceInfo">IsSoftCSA</convert>
+			<convert type="ConditionalShowHide"/>
+		</widget>
 		<widget source="session.CurrentService" render="Pixmap" pixmap="infobar/ico_txt_on.png" position="1534,901" size="50,32" zPosition="2" alphaTest="on">
 			<convert type="ServiceInfo">HasTelext</convert>
 			<convert type="ConditionalShowHide"/>
